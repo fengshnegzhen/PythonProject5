@@ -1,0 +1,6 @@
+id = (input('输入用户名:'), input('输入邮箱：'))
+print('刚插入行的id是:', id)
+id = (input('输入用户名:'), input('输入邮箱：'))
+print('刚插入行的id是:', id)
+id = (input('输入用户名:'), input('输入邮箱：'))
+print('刚插入行的id是:', id)
